@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blind Box Collection History</title>
+    <style>
+        /* Base Page Styles */
+        body {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #f0a500;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Grid Container for Cards */
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(550px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1500px;
+}
+
+/* Individual Blind Box Card */
+.box-card {
+    background-color: #262626;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid #333;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.box-card:hover {
+    transform: translateY(-3px);
+    border-color: #f0a500;
+}
+
+/* Bigger Image Container */
+.box-image-container {
+    width: 180px;
+    height: 180px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #444;
+}
+
+.box-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text Content Styling */
+.box-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.box-number {
+    font-size: 1rem;
+    color: #f0a500;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.box-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    color: #ffffff;
+}
+
+.box-history {
+    font-size: 1rem;
+    color: #cccccc;
+    line-height: 1.6;
+    margin: 0;
+}
+    </style>
+</head>
+<body>
+
+    <h1>Blind Box Collection History</h1>
+
+    <div class="collection-grid">
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-01.jpg" alt="Odin">
+            </div>
+            <div class="box-details">
+                <div class="box-number">01</div>
+                <h3 class="box-title">Odin (The All-Father)</h3>
+                <p class="box-history">The king of Asgard and god of wisdom, war, and magic. He sacrificed his left eye to drink from the Well of Wisdom and is accompanied by his two ravens.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-02.jpg" alt="Thor">
+            </div>
+            <div class="box-details">
+                <div class="box-number">02</div>
+                <h3 class="box-title">Thor (God of Thunder)</h3>
+                <p class="box-history">Odin's fierce son and the protector of humanity. He rides a chariot pulled by goats and wields the mighty hammer Mjolnir to summon lightning.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-03.jpg" alt="Loki">
+            </div>
+            <div class="box-details">
+                <div class="box-number">03</div>
+                <h3 class="box-title">Loki (The Trickster)</h3>
+                <p class="box-history">The master shapeshifter and god of mischief. Though he often helps the gods with his cleverness, his malicious pranks eventually lead to Ragnarok.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-04.jpg" alt="Freya">
+            </div>
+            <div class="box-details">
+                <div class="box-number">04</div>
+                <h3 class="box-title">Freya (Goddess of Beauty)</h3>
+                <p class="box-history">The ruler of love, fertility, and war. She rides a chariot pulled by two large cats and claims half of all brave warriors slain in battle.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-05.jpg" alt="Heimdall">
+            </div>
+            <div class="box-details">
+                <div class="box-number">05</div>
+                <h3 class="box-title">Heimdall (The Watchman)</h3>
+                <p class="box-history">The eternal guardian of Asgard who guards the Bifrost rainbow bridge. He has incredible senses and can hear grass grow across the world.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-06.jpg" alt="Tyr">
+            </div>
+            <div class="box-details">
+                <div class="box-number">06</div>
+                <h3 class="box-title">Tyr (God of War)</h3>
+                <p class="box-history">The bravest god who embodies law and combat. He famously sacrificed his right hand to the monstrous wolf Fenrir to ensure the beast was chained.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-07.jpg" alt="Baldur">
+            </div>
+            <div class="box-details">
+                <div class="box-number">07</div>
+                <h3 class="box-title">Baldur (God of Light)</h3>
+                <p class="box-history">The beloved son of Odin, known for his ultimate beauty and purity. His tragic death involving mistletoe acts as the first warning sign of Ragnarok.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-08.jpg" alt="Hel">
+            </div>
+            <div class="box-details">
+                <div class="box-number">08</div>
+                <h3 class="box-title">Hel (The Underworld)</h3>
+                <p class="box-history">The daughter of Loki who rules over the dead. Her body is famously split right down the middle, appearing half living and half decaying.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-09.jpg" alt="Frigg">
+            </div>
+            <div class="box-details">
+                <div class="box-number">09</div>
+                <h3 class="box-title">Frigg (Queen of Asgard)</h3>
+                <p class="box-history">Odin’s wife and goddess of motherhood. While she knows the exact cosmic fate of every living being in the universe, she strictly keeps it a secret.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-10.jpg" alt="Freyr">
+            </div>
+            <div class="box-details">
+                <div class="box-number">10</div>
+                <h3 class="box-title">Freyr (God of Prosperity)</h3>
+                <p class="box-history">Freya's twin brother who rules over sunshine and wealth. He owns a magical ship that can fold into a pocket and a golden boar that runs through the sky.</p>
+            </div>
+        </div>
+
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-11.jpg" alt="The King">
+            </div>
+            <div class="box-details">
+                <div class="box-number">11</div>
+                <h3 class="box-title">The King</h3>
+                <p class="box-history">Representing medieval royalty, the Lewis Kings sit stoically on carved thrones with swords flat across their laps, symbolizing ultimate authority.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-12.jpg" alt="The Queen">
+            </div>
+            <div class="box-details">
+                <div class="box-number">12</div>
+                <h3 class="box-title">The Queen</h3>
+                <p class="box-history">Famous for her dramatic pose, the Queen holds her chin with a wide-eyed, worried expression, reflecting her role as the king's top advisor during battle.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-13.jpg" alt="The Bishop">
+            </div>
+            <div class="box-details">
+                <div class="box-number">13</div>
+                <h3 class="box-title">The Bishop</h3>
+                <p class="box-history">Dressed in traditional 12th-century church vestments and pointed hats, they hold holy staffs, showing how much power the Church held in the Viking age.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-14.jpg" alt="The Knight">
+            </div>
+            <div class="box-details">
+                <div class="box-number">14</div>
+                <h3 class="box-title">The Knight</h3>
+                <p class="box-history">Depricted riding remarkably small, stout ponies, these heavily armored knights carry long spears and shields, mirroring the elite mounted Viking warriors.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-15.jpg" alt="The Warder">
+            </div>
+            <div class="box-details">
+                <div class="box-number">15</div>
+                <h3 class="box-title">The Warder (Rook)</h3>
+                <p class="box-history">Instead of castle towers, these rooks are fierce foot soldiers standing guard with pointed helmets while tightly gripping their shields.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-16.jpg" alt="The Berserker">
+            </div>
+            <div class="box-details">
+                <div class="box-number">16</div>
+                <h3 class="box-title">The Berserker</h3>
+                <p class="box-history">The most famous piece in the hoard! These wild warriors are shown in a terrifying battle fury, maniacally biting the tops of their shields.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-17.jpg" alt="The Pawn">
+            </div>
+            <div class="box-details">
+                <div class="box-number">17</div>
+                <h3 class="box-title">The Pawn</h3>
+                <p class="box-history">Unlike the expressive character pieces, the Pawns are simple geometric shapes representing nameless, low-ranking peasants on the front lines.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-18.jpg" alt="The Hoard">
+            </div>
+            <div class="box-details">
+                <div class="box-number">18</div>
+                <h3 class="box-title">The Hoard (Discovery)</h3>
+                <p class="box-history">In 1831, a Scotsman uncovered a hidden sand chamber in Uig Bay containing 93 beautifully preserved gaming pieces carved out of precious walrus ivory.</p>
+            </div>
+        </div>
+
+        <div class="box-card">
+            <div class="box-image-container">
+                <img src="box-19.jpg" alt="The Artisan">
+            </div>
+            <div class="box-details">
+                <div class="box-number">19</div>
+                <h3 class="box-title">The Artisan (Origin)</h3>
+                <p class="box-history">Carved between 1150 and 1200 AD in Trondheim, Norway. Some historical legends attribute their fine details to a master female carver named Margaret.</p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
